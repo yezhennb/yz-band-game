@@ -1,0 +1,64 @@
+{
+  "item": {
+    "id": "979861126532",
+    "restype": "watchface",
+    "name": "潮庭",
+    "description": "仿《纪念碑谷》的lua表盘游戏\n在漂浮于云海之上的古老庭院中，跟随孤独的旅人，探索被遗忘的建筑与机关。旋转视角，让彼此分离的道路重新相遇；点亮晶石，唤醒沉睡的高塔。\n\n32 个章节，192 道空间谜题。从晨曦中的第一座石桥，到暮色下的最后一道拱门，每一次转动，都可能发现新的世界。\n\n也可以邀请朋友，在同一块手环上展开一场智慧的较量。\n\n作者：yz · 交流QQ群：1124277353",
+    "preview": [
+      "media/56358.png",
+      "media/56357.png",
+      "media/56356.png",
+      "media/56355.png",
+      "media/56354.png",
+      "media/56342.png",
+      "media/56341.png",
+      "media/56340.png",
+      "media/56339.png",
+      "media/56338.png"
+    ],
+    "icon": "media/56377.webp",
+    "cover": "media/56373.webp",
+    "author": [
+      {
+        "name": "chenchen63",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/TideCourt-RW6.bin",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/TideCourt-Band10.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/TideCourt-Band10.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/TideCourt 10Pro.bin",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/TideCourt-.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/TideCourt 9Pro.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
