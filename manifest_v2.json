@@ -26,34 +26,34 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/TideCourt-RW6.bin",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/RW6.bin",
+      "versionCode": 65792
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/TideCourt-Band10.bin",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/Band10.bin",
+      "versionCode": 65792
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/TideCourt-Band10.bin",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/Band10.bin",
+      "versionCode": 65792
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/TideCourt 10Pro.bin",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/10Pro.bin",
+      "versionCode": 65792
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/TideCourt-.bin",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/Band9.bin",
+      "versionCode": 65792
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/TideCourt 9Pro.bin",
-      "versionCode": 65536
+      "version": "1.1.0",
+      "file_name": "downloads/9Pro.bin",
+      "versionCode": 65792
     }
   },
   "ext": {
